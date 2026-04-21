@@ -1,0 +1,35 @@
+.accordion {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  margin: 2rem 0;
+}
+
+.accordion details {
+  padding: 1rem;
+  border-bottom: 1px solid #eee;
+}
+
+.accordion details:last-child {
+  border-bottom: none;
+}
+
+.accordion summary {
+  font-weight: bold;
+  cursor: pointer;
+  list-style: none; /* Hides default arrow */
+  display: flex;
+  justify-content: space-between;
+}
+
+.accordion summary::-webkit-details-marker {
+  display: none;
+}
+
+/* Optional: Add a simple plus/minus icon */
+.accordion summary::after {
+  content: '+';
+}
+
+.accordion details[open] summary::after {
+  content: '-';
+}
